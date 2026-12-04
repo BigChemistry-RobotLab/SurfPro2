@@ -37,7 +37,7 @@ df["InChI"] = inchi_list
 df["CMC"] = df["CMC (mM)"] / 1000
 df["pCMC"] = -np.log10(df.CMC)
 
-df["Temp_Celsius"] = df["Temperature (K)"] - 272.15
+df["Temp_Celsius"] = df["Temperature (K)"] - 273.15
 df["Area_min"] = df["Area/molecule (A2)"] / 100
 
 df = df.rename(

@@ -1,0 +1,7 @@
+[[mata2005]]
+property = "CMC"
+value = 0.1
+method = "conductometry"
+temperature = 40
+identifier = "CTAB"
+flag = "possible typo in source Table 2 (page 152)"
