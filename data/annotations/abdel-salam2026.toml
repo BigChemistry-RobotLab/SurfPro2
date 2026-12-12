@@ -1,0 +1,23 @@
+[[abdel-salam2016]]
+property = "C20"
+value = 0.005
+method = "tensiometry"
+temperature = 25.0
+identifier = "iia"
+flag = "possibly converted from C20 values mM units"
+
+[[abdel-salam2016]]
+property = "C20"
+value = 0.00447
+method = "tensiometry"
+temperature = 25.0
+identifier = "IIb"
+flag = "possibly converted from C20 values mM units"
+
+[[abdel-salam2016]]
+property = "C20"
+value = 0.0044
+method = "tensiometry"
+temperature = 25.0
+identifier = "IIc"
+flag = "possibly converted from C20 values mM units"

@@ -1,0 +1,47 @@
+[[sastry2012]]
+property = "C20"
+value = 0.794328234724281
+method = "tensiometry"
+temperature = 25.0
+identifier = "1-Butylpyridinium chloride"
+flag = "possibly converted from C20 values mM units"
+
+[[sastry2012]]
+property = "C20"
+value = 0.0316227766016838
+method = "tensiometry"
+temperature = 25.0
+identifier = "1-Hexylpyridinium chloride"
+flag = "possibly converted from C20 values mM units"
+
+[[sastry2012]]
+property = "C20"
+value = 0.0251188643150958
+method = "tensiometry"
+temperature = 25.0
+identifier = "1-Octylpyridinium chloride"
+flag = "possibly converted from C20 values mM units"
+
+[[sastry2012]]
+property = "C20"
+value = 0.0125892541179417
+method = "tensiometry"
+temperature = 25.0
+identifier = "1-Octyl-3-methylpyridinium chloride"
+flag = "possibly converted from C20 values mM units"
+
+[[sastry2012]]
+property = "C20"
+value = 0.00630957344480193
+method = "tensiometry"
+temperature = 25.0
+identifier = "1-Octyl-4-methylpyridinium chloride"
+flag = "possibly converted from C20 values mM units"
+
+[[sastry2012]]
+property = "C20"
+value = 0.001
+method = "tensiometry"
+temperature = 25.0
+identifier = "1-Octyl-2-methylpyridinium chloride"
+flag = "possibly converted from C20 values mM units"

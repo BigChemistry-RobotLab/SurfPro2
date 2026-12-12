@@ -1,0 +1,47 @@
+[[patial2014a]]
+property = "C20"
+value = 0.179
+method = "tensiometry"
+temperature = 25.0
+identifier = "9"
+flag = "possibly converted from values in mM"
+
+[[patial2014a]]
+property = "C20"
+value = 0.149
+method = "tensiometry"
+temperature = 25.0
+identifier = "12"
+flag = "possibly converted from values in mM"
+
+[[patial2014a]]
+property = "C20"
+value = 0.049
+method = "tensiometry"
+temperature = 25.0
+identifier = "11"
+flag = "possibly converted from values in mM"
+
+[[patial2014a]]
+property = "C20"
+value = 0.047
+method = "tensiometry"
+temperature = 25.0
+identifier = "8"
+flag = "possibly converted from values in mM"
+
+[[patial2014a]]
+property = "C20"
+value = 0.016
+method = "tensiometry"
+temperature = 25.0
+identifier = "10"
+flag = "possibly converted from values in mM"
+
+[[patial2014a]]
+property = "C20"
+value = 0.011
+method = "tensiometry"
+temperature = 25.0
+identifier = "7"
+flag = "possibly converted from values in mM"

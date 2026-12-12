@@ -1,0 +1,23 @@
+[[cao2015]]
+property = "C20"
+value = 0.630957344480193
+method = "tensiometry"
+temperature = 25.0
+identifier = "C12ABzMe2Cl19"
+flag = "incorrect convertion from values in mM (see shimizu2003)"
+
+[[cao2015]]
+property = "C20"
+value = 0.407380277804113
+method = "tensiometry"
+temperature = 25.0
+identifier = "C14ABzMe2Cl19"
+flag = "incorrect convertion from values in mM (see shimizu2003)"
+
+[[cao2015]]
+property = "C20"
+value = 0.112201845430196
+method = "tensiometry"
+temperature = 25.0
+identifier = "C16ABzMe2Cl19"
+flag = "incorrect convertion from values in mM (see shimizu2003)"
