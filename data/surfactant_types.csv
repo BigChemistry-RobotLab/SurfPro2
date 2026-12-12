@@ -1902,3 +1902,9 @@ C[Si](C)(C)O[Si](C)(CCCO[C@@H]1O[C@H](CO)[C@@H](O[C@H]2O[C@H](CO)[C@@H](O)[C@H](
 C[Si](C)(C)O[Si](CCCNC(=O)[C@H](O)[C@@H](O)[C@H](O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)[C@H](O)CO)(O[Si](C)(C)C)O[Si](C)(C)C,non-ionic,silicon based,sugar based
 C[Si](C)(C)O[Si](CCCO[C@@H]1O[C@H](CO)[C@@H](O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H](O)[C@H]1O)(O[Si](C)(C)C)O[Si](C)(C)C,non-ionic,silicon based,sugar based
 C[Si](C)(C)O[Si](C)(CCCNC(=O)[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO)O[Si](C)(C)C,non-ionic,silicon based,sugar based
+CCCCCCCCCCCCP(C)(C)=O,non-ionic,
+CCCCCCCCCCNC(=O)[C@H](O)[C@@H](O)[C@H](O[C@@H]1O[C@H](CO)[C@H](O)[C@H](O)[C@H]1O)[C@H](O)CO,non-ionic,sugar based
+CCCCCCCCCCP(C)(C)=O,non-ionic,
+CCCCCCCCP(C)(C)=O,non-ionic,
+CCCCO[C@@H]1O[C@H](CO)[C@H](O)[C@@H](O)[C@@H]1O,non-ionic,sugar based
+C[Si](CCSCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO)(O[Si](C)(C)c1ccccc1)O[Si](C)(C)c1ccccc1,non-ionic,silicon based
