@@ -48,6 +48,8 @@ def prepare_ml_subset(df):
 
 
 def report_dataset(df):
+
+    print(df[df.surfactant_type.isna()].SMILES.to_list())
     counts = np.unique(df.surfactant_type, return_counts=True)
     type_counts = {typ: int(n) for typ, n in zip(counts[0], counts[1])}
 
@@ -73,7 +75,7 @@ def build_ml_subset(db_file):
 
     df = extract_ml_subset(
         db_file,
-        "queries/extract_ml_subset.sql",
+        "./src/surfpro2/queries/extract_ml_subset.sql",
     )
 
     df = prepare_ml_subset(df)

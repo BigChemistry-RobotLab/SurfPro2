@@ -1,3 +1,4 @@
+import sys
 import toml
 import sqlite3
 import pandas as pd
@@ -7,11 +8,11 @@ config = toml.loads(Path("config.toml").read_text())
 
 DB_PATH = config["DB_PATH"]
 
-query = Path("queries/extract_all_compounds.sql").read_text()
+query = Path("./src/surfpro2/queries/extract_all_compounds.sql").read_text()
 
 if not Path(DB_PATH).is_file():
     print(DB_PATH, "does not yet exist. Try building it first.")
-    quit()
+    sys.exit()
 
 connection = sqlite3.connect(DB_PATH)
 connection.row_factory = sqlite3.Row

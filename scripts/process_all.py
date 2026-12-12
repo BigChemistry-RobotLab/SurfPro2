@@ -1,47 +1,9 @@
-import os
-import subprocess
+from pathlib import Path
 
-LOG_FILE = "crash_log.txt"
+from surfpro2.utils import run_process_in_subdirs
 
-
-def log_crash(message):
-    with open(LOG_FILE, "a") as f:
-        f.write(message + "\n")
-
-
-def run_process_in_subdirs(root_dir):
-    # Clear previous log
-    open(LOG_FILE, "w").close()
-
-    for dirpath, dirnames, filenames in os.walk(root_dir):
-        if dirpath == root_dir:
-            continue
-
-        script_path = os.path.join(dirpath, "process_data.py")
-
-        if os.path.isfile(script_path):
-            print(f"Running in: {dirpath}")
-
-            try:
-                result = subprocess.run(
-                    ["python", "process_data.py"],
-                    cwd=dirpath,
-                    capture_output=True,
-                    text=True,
-                )
-
-                # Non-zero exit code means crash
-                if result.returncode != 0:
-                    msg = f"[CRASH] {dirpath}\nExit code: {result.returncode}\n{result.stderr}"
-                    print(msg)
-                    log_crash(msg)
-
-            except Exception as e:
-                msg = f"[EXCEPTION] {dirpath}: {e}"
-                print(msg)
-                log_crash(msg)
-
+REPO_ROOT = Path(__file__).resolve().parents[1]
 
 if __name__ == "__main__":
-    root_directory = "./data/sources"
+    root_directory = REPO_ROOT / "data" / "sources"
     run_process_in_subdirs(root_directory)

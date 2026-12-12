@@ -7,7 +7,16 @@ import csv
 import sqlite3
 from pathlib import Path
 
-PROPERTY_INFO = toml.loads(Path("data/property_info.toml").read_text())
+REPO_ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_CONFIG_PATH = REPO_ROOT / "config.toml"
+PROPERTY_INFO_PATH = REPO_ROOT / "data/property_info.toml"
+PROPERTY_INFO = toml.loads(Path(PROPERTY_INFO_PATH).read_text())
+
+
+def get_connection(db_path: Path) -> sqlite3.Connection:
+    connection = sqlite3.connect(db_path)
+    connection.execute("PRAGMA foreign_keys = ON")
+    return connection
 
 
 def create_database(DB_PATH, schema_file):

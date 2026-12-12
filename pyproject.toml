@@ -1,5 +1,5 @@
 [project]
-name = "SurfPro2"
+name = "surfpro2"
 version = "2026.0.0"
 dependencies = [
     "bibtexparser==1.4.4",
@@ -12,3 +12,7 @@ dependencies = [
     "toml==0.10.2"
 ]
 requires-python = ">=3.12,<3.14"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14"]
+build-backend = "uv_build"

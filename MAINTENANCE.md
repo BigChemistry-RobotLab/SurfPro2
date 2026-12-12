@@ -111,11 +111,11 @@ This checklist is provided here for the Lead Maintainer to follow.
 - [ ] Update version.toml,
 - [ ] Update CHANGELOG.md,
 - [ ] Commit the changes,
-- [ ] Prepare the built files (`python scripts/release.py`)
+- [ ] Prepare the built files (`uv run scripts/release.py`)
 - [ ] Review the built database
 - [ ] Merge/rebase changes into the main branch
 - [ ] Create a git tag (`git tag v2.0.0; git push; git push --tags`),
-- [ ] Rebuild the release files from the tagged repository state (`python scripts/release.py`)
+- [ ] Rebuild the release files from the tagged repository state (`uv run python scripts/release.py`)
 - [ ] Create a GitHub release (attach built files),
 - [ ] Publish the Zenodo release with the database stored in the `target` directory.
 

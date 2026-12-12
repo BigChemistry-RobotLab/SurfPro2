@@ -2,6 +2,7 @@ import toml
 import sqlite3
 import pandas as pd
 from pathlib import Path
+from surfpro2.config import load_config
 
 config = toml.loads(Path("config.toml").read_text())
 

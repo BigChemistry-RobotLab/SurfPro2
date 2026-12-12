@@ -23,22 +23,18 @@ To build SurfPro2 yourself, please follow the steps below.
 You can either clone the repository (`git clone https://github.com/BigChemistry-RobotLab/SurfPro2.git`) or download it from [GitHub](https://github.com/BigChemistry-RobotLab/SurfPro2.git) or [Zenodo](https://doi.org/10.5281/zenodo.21456551).
 Once you have it on your computer, navigate to the SurfPro2 directory in your command line (the directory which contains this file).
 
-### Install Dependencies
+### Dependencies
 
-The scripts in this repository have been tested with Python 3.12.
-The dependencies can be installed by running the command below.
-Consider creating a virtual environment first (e.g. using anaconda/miniconda/mamba, UV, or venv, as you prefer).
-
-```
-pip install -r requirements.txt
-```
+The code in this repository is managed using [uv](https://docs.astral.sh/uv/).
+Dependencies are listed in `pyproject.toml` and uv should take care of keeping everything up to date when scripts are run.
+You may with to run `uv sync` before running scripts.
 
 ### Build the Database
 
 After installing the dependencies, run the following command to build the database:
 
 ```
-python scripts/initialise_database.py
+uv run scripts/initialise_database.py
 ```
 
 This command runs a script which reads all of the curated data files, and compiles the data in them into the SurfPro2 database.
@@ -59,6 +55,20 @@ Running this script will deposit the data subset in the file `target/surfpro2_ml
 The database is updated by modifying or creating files in `data/sources/<ref_key>/source_data`, and creating or updating the file `data/sources/<ref_key>/process_data.py`.
 Running the `process_data.py` script in its parent directory should process the source data into a standardised file in the `processed_data` directory.
 Please see [`CURATION.md`](./CURATION.md) and [`MAINTENANCE.md`](./MAINTENANCE.md) for guidance on how to curate the database.
+
+## Reporting Issues with Data
+
+If you find an issue with any of the data or processing scripts reported in the database there are two options.
+
+- fix them yourself, and make a pull request detailing your reasons for the updates (please see [`CURATION.md`](./CURATION.md) and [`MAINTENANCE.md`](./MAINTENANCE.md) for more guidelines), or,
+- report the issue to the curators, including information on:
+  - the keyid of the source to be updated,
+  - the property name
+  - the value of the property
+  - the method used to obtain the property
+  - the temperature of the measurement
+  - the compound identifier provided in the source,
+  - a flag to attach to the data point.
 
 ## License
 

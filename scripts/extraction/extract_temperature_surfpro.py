@@ -13,7 +13,7 @@ CITATION_GRAPH = config["CITATION_GRAPH"]
 SCHEMA_FILE = config["SCHEMA_FILE"]
 assert Path(DB_PATH).is_file()
 
-query = Path("queries/extract_surfpro_temperature.sql").read_text()
+query = Path("./src/surfpro2/queries/extract_surfpro_temperature.sql").read_text()
 
 connection = sqlite3.connect(DB_PATH)
 connection.row_factory = sqlite3.Row
