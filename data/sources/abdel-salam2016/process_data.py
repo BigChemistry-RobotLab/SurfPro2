@@ -38,6 +38,7 @@ df = df.rename(
 
 df = df.drop(
     columns=[
+        "pC20",
         "cmc/ mmol L-1",
         "Γmax/10-10 (mol/cm2)",
         "A 10^20 nm2",
